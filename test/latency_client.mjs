@@ -1,7 +1,9 @@
-// Đo thật chi phí tính toán tái đánh giá phía client: haversine + point-in-polygon
-// trên 25 sự kiện thật, cùng thuật toán với GeoLib.sol nhưng chạy bằng JS double.
+// Client-side re-assessment cost: haversine + point-in-polygon over the 25 stable-boundary
+// field events, same algorithm as GeoLib.sol but in IEEE-754 double precision.
 import fs from 'fs';
-const D = 'new URL('../data', import.meta.url).pathname';
+import os from 'os';
+import { fileURLToPath } from 'url';
+const D = fileURLToPath(new URL('../data', import.meta.url));
 const polys = JSON.parse(fs.readFileSync(`${D}/polygons.json`,'utf8'));
 const rows  = fs.readFileSync(`${D}/events_raw.csv`,'utf8').trim().split('\n').slice(1)
   .map(l=>l.split(',')).map(c=>({lot:c[0],lat:+c[5],lon:+c[6]}))
@@ -36,14 +38,27 @@ const pass=()=>{let acc=0;
     for(const [g,y] of LENS) acc += d<=g?0:(d<=y?1:2);}
   return acc;};
 
-for(let i=0;i<200;i++) pass();               // warm-up JIT
-const N=1000, t=[];
-for(let i=0;i<N;i++){const s=process.hrtime.bigint(); pass();
-  t.push(Number(process.hrtime.bigint()-s)/1e6);}
+// Design reported in the manuscript (Section 4.6): 400 warm-up passes, then 200 samples,
+// each sample timing 200 consecutive passes and dividing, so that a sample spans
+// several milliseconds and sits well clear of timer quantisation.
+const WARM=400, SAMPLES=200, BATCH=200;
+for(let i=0;i<WARM;i++) pass();
+const t=[];
+for(let k=0;k<SAMPLES;k++){const s=process.hrtime.bigint();
+  for(let j=0;j<BATCH;j++) pass();
+  t.push(Number(process.hrtime.bigint()-s)/1e6/BATCH);}
 t.sort((a,b)=>a-b);
-const mean=t.reduce((a,b)=>a+b)/N;
-const sd=Math.sqrt(t.reduce((a,b)=>a+(b-mean)**2,0)/(N-1));
-console.log(`su kien=${rows.length}  lens=3  lan lap=${N}`);
-console.log(`toan bo 25 su kien x 3 lens : mean=${mean.toFixed(4)} ms  SD=${sd.toFixed(4)}  p50=${t[500].toFixed(4)}  p95=${t[950].toFixed(4)}`);
-console.log(`quy ve moi su kien moi lens  : ${(mean/(rows.length*3)*1000).toFixed(2)} us`);
+const q=(p)=>t[Math.min(t.length-1,Math.floor(p*t.length))];
+const mean=t.reduce((a,b)=>a+b)/SAMPLES;
+const sd=Math.sqrt(t.reduce((a,b)=>a+(b-mean)**2,0)/(SAMPLES-1));
+console.log(`events=${rows.length}  lenses=${LENS.length}  samples=${SAMPLES} x ${BATCH} passes  warm-up=${WARM}`);
+console.log(`per pass (25 events x 3 lenses): mean=${mean.toFixed(5)} ms  SD=${sd.toFixed(5)}  p50=${q(0.5).toFixed(5)}  p95=${q(0.95).toFixed(5)}`);
+console.log(`per event per lens: ${(mean/(rows.length*LENS.length)*1000).toFixed(3)} us`);
 console.log(`node ${process.version}`);
+const result = { events: rows.length, lenses: LENS.length, warmUp: WARM, samples: SAMPLES, passesPerSample: BATCH,
+  meanMsPerPass: mean, sdMs: sd, p50Ms: q(0.5), p95Ms: q(0.95),
+  usPerEventPerLens: mean / (rows.length * LENS.length) * 1000,
+  node: process.version, cpu: os.cpus()[0].model, platform: `${os.platform()} ${os.arch()}`,
+  date: new Date().toISOString() };
+fs.writeFileSync(`${D}/latency_results.json`, JSON.stringify(result, null, 2) + '\n');
+console.log(`written ${D}/latency_results.json`);

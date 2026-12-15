@@ -1,0 +1,1530 @@
+{
+ "B_rederivation": {
+  "n": 25,
+  "containmentAgreementWithSystem": 25,
+  "maxAbsDiffPythonVsSystem_m": 0.46,
+  "meanAbsDiffPythonVsSystem_m": 0.093,
+  "insideEvents": 15,
+  "insideBoundaryDistance_m_min_median_max": [
+   5.2,
+   20.7,
+   110.4
+  ],
+  "events": [
+   {
+    "lot": "BaSao",
+    "event": 1,
+    "system": 26,
+    "geolib": 25,
+    "python": 25.54,
+    "inside": false,
+    "boundaryDistance": 25.54
+   },
+   {
+    "lot": "BaSao",
+    "event": 2,
+    "system": 10,
+    "geolib": 10,
+    "python": 10.05,
+    "inside": false,
+    "boundaryDistance": 10.05
+   },
+   {
+    "lot": "BaSao",
+    "event": 3,
+    "system": 0,
+    "geolib": 0,
+    "python": 0.0,
+    "inside": true,
+    "boundaryDistance": 104.35
+   },
+   {
+    "lot": "BaSao",
+    "event": 4,
+    "system": 12,
+    "geolib": 11,
+    "python": 11.74,
+    "inside": false,
+    "boundaryDistance": 11.74
+   },
+   {
+    "lot": "BaSao",
+    "event": 5,
+    "system": 0,
+    "geolib": 0,
+    "python": 0.0,
+    "inside": true,
+    "boundaryDistance": 10.95
+   },
+   {
+    "lot": "BaSao",
+    "event": 6,
+    "system": 0,
+    "geolib": 0,
+    "python": 0.0,
+    "inside": true,
+    "boundaryDistance": 29.34
+   },
+   {
+    "lot": "BaSao",
+    "event": 7,
+    "system": 0,
+    "geolib": 0,
+    "python": 0.0,
+    "inside": true,
+    "boundaryDistance": 20.72
+   },
+   {
+    "lot": "BaSao",
+    "event": 8,
+    "system": 0,
+    "geolib": 0,
+    "python": 0.0,
+    "inside": true,
+    "boundaryDistance": 5.18
+   },
+   {
+    "lot": "BaSao",
+    "event": 9,
+    "system": 0,
+    "geolib": 0,
+    "python": 0.0,
+    "inside": true,
+    "boundaryDistance": 110.39
+   },
+   {
+    "lot": "BaSao",
+    "event": 10,
+    "system": 26,
+    "geolib": 25,
+    "python": 25.91,
+    "inside": false,
+    "boundaryDistance": 25.91
+   },
+   {
+    "lot": "BaSao",
+    "event": 11,
+    "system": 0,
+    "geolib": 0,
+    "python": 0.0,
+    "inside": true,
+    "boundaryDistance": 26.26
+   },
+   {
+    "lot": "BaSao",
+    "event": 12,
+    "system": 0,
+    "geolib": 0,
+    "python": 0.0,
+    "inside": true,
+    "boundaryDistance": 5.42
+   },
+   {
+    "lot": "BaSao",
+    "event": 13,
+    "system": 17,
+    "geolib": 17,
+    "python": 17.1,
+    "inside": false,
+    "boundaryDistance": 17.1
+   },
+   {
+    "lot": "BaSao",
+    "event": 14,
+    "system": 17,
+    "geolib": 17,
+    "python": 17.26,
+    "inside": false,
+    "boundaryDistance": 17.26
+   },
+   {
+    "lot": "BaSao",
+    "event": 15,
+    "system": 0,
+    "geolib": 0,
+    "python": 0.0,
+    "inside": true,
+    "boundaryDistance": 33.25
+   },
+   {
+    "lot": "BaSao",
+    "event": 16,
+    "system": 0,
+    "geolib": 0,
+    "python": 0.0,
+    "inside": true,
+    "boundaryDistance": 16.31
+   },
+   {
+    "lot": "BaSao",
+    "event": 17,
+    "system": 26,
+    "geolib": 26,
+    "python": 26.33,
+    "inside": false,
+    "boundaryDistance": 26.33
+   },
+   {
+    "lot": "BaSao",
+    "event": 18,
+    "system": 0,
+    "geolib": 0,
+    "python": 0.0,
+    "inside": true,
+    "boundaryDistance": 13.01
+   },
+   {
+    "lot": "BaSao",
+    "event": 19,
+    "system": 0,
+    "geolib": 0,
+    "python": 0.0,
+    "inside": true,
+    "boundaryDistance": 5.84
+   },
+   {
+    "lot": "BaSao",
+    "event": 20,
+    "system": 0,
+    "geolib": 0,
+    "python": 0.0,
+    "inside": true,
+    "boundaryDistance": 17.28
+   },
+   {
+    "lot": "BaSao",
+    "event": 21,
+    "system": 0,
+    "geolib": 0,
+    "python": 0.0,
+    "inside": true,
+    "boundaryDistance": 21.83
+   },
+   {
+    "lot": "BaSao",
+    "event": 22,
+    "system": 0,
+    "geolib": 0,
+    "python": 0.0,
+    "inside": true,
+    "boundaryDistance": 21.83
+   },
+   {
+    "lot": "NutriGreen",
+    "event": 1,
+    "system": 51,
+    "geolib": 51,
+    "python": 51.39,
+    "inside": false,
+    "boundaryDistance": 51.39
+   },
+   {
+    "lot": "NutriGreen",
+    "event": 2,
+    "system": 19,
+    "geolib": 19,
+    "python": 19.19,
+    "inside": false,
+    "boundaryDistance": 19.19
+   },
+   {
+    "lot": "NutriGreen",
+    "event": 3,
+    "system": 25,
+    "geolib": 24,
+    "python": 24.8,
+    "inside": false,
+    "boundaryDistance": 24.8
+   }
+  ]
+ },
+ "C_table3_matches_released_matrix": true,
+ "C_label_counts": {
+  "producer-v1": {
+   "G": 24,
+   "Y": 1,
+   "R": 0
+  },
+  "eudr-v1": {
+   "G": 24,
+   "Y": 1,
+   "R": 0
+  },
+  "cb-v1": {
+   "G": 20,
+   "Y": 4,
+   "R": 1
+  }
+ },
+ "C_pairwise_changes": {
+  "eudr-v1->producer-v1": 0,
+  "cb-v1->producer-v1": 5,
+  "cb-v1->eudr-v1": 5
+ },
+ "C_proposition_check": {
+  "gridPairs": 17061,
+  "randomPairs": 20000,
+  "mismatches": 0
+ },
+ "C_surface_vs_producer": {
+  "shareOfGridWithZeroChange": 0.2198,
+  "shareOfGridWithChangeAtLeast20pct": 0.2242,
+  "maxShareChanged": 0.4,
+  "maxPossible_outsideEvents": 10,
+  "zeroChangeRegion_note": "theta_G in [26,50] and theta_Y in [51,100] (any pair) leaves all 25 labels unchanged",
+  "zeroChangeRegionVerified": true
+ },
+ "D_implementation_drift": {
+  "eventsWithDifferentRoundedDistance": [
+   [
+    "BaSao",
+    1,
+    26,
+    25
+   ],
+   [
+    "BaSao",
+    4,
+    12,
+    11
+   ],
+   [
+    "BaSao",
+    10,
+    26,
+    25
+   ],
+   [
+    "NutriGreen",
+    3,
+    25,
+    24
+   ]
+  ],
+  "gridPairsWithAtLeastOneImplementationDependentLabel": 600,
+  "shareOfGrid": 0.0352,
+  "affectsTheThreeStudyLenses": false,
+  "criticalThresholds_m": [
+   11,
+   24,
+   25
+  ]
+ },
+ "E_gnss": {
+  "sigmaPerAxis_m": [
+   2.5,
+   5.0,
+   10.0
+  ],
+  "draws": 20000,
+  "results": {
+   "2.5": {
+    "perLens": {
+     "producer-v1": {
+      "expectedRelabelled": 0.28,
+      "eventsBelow95": 1
+     },
+     "eudr-v1": {
+      "expectedRelabelled": 0.18,
+      "eventsBelow95": 2
+     },
+     "cb-v1": {
+      "expectedRelabelled": 0.97,
+      "eventsBelow95": 4
+     }
+    },
+    "expectedLensSensitive_producer_vs_cb": 5.58,
+    "expectedLensSensitiveShare": 0.223,
+    "expectedLensSensitive_producer_vs_eudr": 0.46,
+    "pAtLeastOne_producer_vs_eudr": 0.402
+   },
+   "5.0": {
+    "perLens": {
+     "producer-v1": {
+      "expectedRelabelled": 0.37,
+      "eventsBelow95": 1
+     },
+     "eudr-v1": {
+      "expectedRelabelled": 0.79,
+      "eventsBelow95": 4
+     },
+     "cb-v1": {
+      "expectedRelabelled": 1.98,
+      "eventsBelow95": 8
+     }
+    },
+    "expectedLensSensitive_producer_vs_cb": 5.57,
+    "expectedLensSensitiveShare": 0.223,
+    "expectedLensSensitive_producer_vs_eudr": 1.17,
+    "pAtLeastOne_producer_vs_eudr": 0.741
+   },
+   "10.0": {
+    "perLens": {
+     "producer-v1": {
+      "expectedRelabelled": 0.45,
+      "eventsBelow95": 1
+     },
+     "eudr-v1": {
+      "expectedRelabelled": 1.75,
+      "eventsBelow95": 7
+     },
+     "cb-v1": {
+      "expectedRelabelled": 3.24,
+      "eventsBelow95": 10
+     }
+    },
+    "expectedLensSensitive_producer_vs_cb": 5.51,
+    "expectedLensSensitiveShare": 0.22,
+    "expectedLensSensitive_producer_vs_eudr": 2.11,
+    "pAtLeastOne_producer_vs_eudr": 0.919
+   }
+  },
+  "outsideEventStability": [
+   {
+    "sigma": 2.5,
+    "lot": "BaSao",
+    "event": 1,
+    "d": 26.0,
+    "lens": "producer-v1",
+    "pSame": 1.0
+   },
+   {
+    "sigma": 2.5,
+    "lot": "BaSao",
+    "event": 1,
+    "d": 26.0,
+    "lens": "eudr-v1",
+    "pSame": 0.9648
+   },
+   {
+    "sigma": 2.5,
+    "lot": "BaSao",
+    "event": 1,
+    "d": 26.0,
+    "lens": "cb-v1",
+    "pSame": 0.9868
+   },
+   {
+    "sigma": 2.5,
+    "lot": "BaSao",
+    "event": 2,
+    "d": 10.0,
+    "lens": "producer-v1",
+    "pSame": 1.0
+   },
+   {
+    "sigma": 2.5,
+    "lot": "BaSao",
+    "event": 2,
+    "d": 10.0,
+    "lens": "eudr-v1",
+    "pSame": 1.0
+   },
+   {
+    "sigma": 2.5,
+    "lot": "BaSao",
+    "event": 2,
+    "d": 10.0,
+    "lens": "cb-v1",
+    "pSame": 1.0
+   },
+   {
+    "sigma": 2.5,
+    "lot": "BaSao",
+    "event": 4,
+    "d": 12.0,
+    "lens": "producer-v1",
+    "pSame": 1.0
+   },
+   {
+    "sigma": 2.5,
+    "lot": "BaSao",
+    "event": 4,
+    "d": 12.0,
+    "lens": "eudr-v1",
+    "pSame": 1.0
+   },
+   {
+    "sigma": 2.5,
+    "lot": "BaSao",
+    "event": 4,
+    "d": 12.0,
+    "lens": "cb-v1",
+    "pSame": 0.9992
+   },
+   {
+    "sigma": 2.5,
+    "lot": "BaSao",
+    "event": 10,
+    "d": 26.0,
+    "lens": "producer-v1",
+    "pSame": 1.0
+   },
+   {
+    "sigma": 2.5,
+    "lot": "BaSao",
+    "event": 10,
+    "d": 26.0,
+    "lens": "eudr-v1",
+    "pSame": 0.9463
+   },
+   {
+    "sigma": 2.5,
+    "lot": "BaSao",
+    "event": 10,
+    "d": 26.0,
+    "lens": "cb-v1",
+    "pSame": 0.9925
+   },
+   {
+    "sigma": 2.5,
+    "lot": "BaSao",
+    "event": 13,
+    "d": 17.0,
+    "lens": "producer-v1",
+    "pSame": 1.0
+   },
+   {
+    "sigma": 2.5,
+    "lot": "BaSao",
+    "event": 13,
+    "d": 17.0,
+    "lens": "eudr-v1",
+    "pSame": 1.0
+   },
+   {
+    "sigma": 2.5,
+    "lot": "BaSao",
+    "event": 13,
+    "d": 17.0,
+    "lens": "cb-v1",
+    "pSame": 0.8768
+   },
+   {
+    "sigma": 2.5,
+    "lot": "BaSao",
+    "event": 14,
+    "d": 17.0,
+    "lens": "producer-v1",
+    "pSame": 1.0
+   },
+   {
+    "sigma": 2.5,
+    "lot": "BaSao",
+    "event": 14,
+    "d": 17.0,
+    "lens": "eudr-v1",
+    "pSame": 1.0
+   },
+   {
+    "sigma": 2.5,
+    "lot": "BaSao",
+    "event": 14,
+    "d": 17.0,
+    "lens": "cb-v1",
+    "pSame": 0.8655
+   },
+   {
+    "sigma": 2.5,
+    "lot": "BaSao",
+    "event": 17,
+    "d": 26.0,
+    "lens": "producer-v1",
+    "pSame": 1.0
+   },
+   {
+    "sigma": 2.5,
+    "lot": "BaSao",
+    "event": 17,
+    "d": 26.0,
+    "lens": "eudr-v1",
+    "pSame": 0.9293
+   },
+   {
+    "sigma": 2.5,
+    "lot": "BaSao",
+    "event": 17,
+    "d": 26.0,
+    "lens": "cb-v1",
+    "pSame": 0.9944
+   },
+   {
+    "sigma": 2.5,
+    "lot": "NutriGreen",
+    "event": 1,
+    "d": 51.0,
+    "lens": "producer-v1",
+    "pSame": 0.7183
+   },
+   {
+    "sigma": 2.5,
+    "lot": "NutriGreen",
+    "event": 1,
+    "d": 51.0,
+    "lens": "eudr-v1",
+    "pSame": 1.0
+   },
+   {
+    "sigma": 2.5,
+    "lot": "NutriGreen",
+    "event": 1,
+    "d": 51.0,
+    "lens": "cb-v1",
+    "pSame": 0.7183
+   },
+   {
+    "sigma": 2.5,
+    "lot": "NutriGreen",
+    "event": 2,
+    "d": 19.0,
+    "lens": "producer-v1",
+    "pSame": 1.0
+   },
+   {
+    "sigma": 2.5,
+    "lot": "NutriGreen",
+    "event": 2,
+    "d": 19.0,
+    "lens": "eudr-v1",
+    "pSame": 1.0
+   },
+   {
+    "sigma": 2.5,
+    "lot": "NutriGreen",
+    "event": 2,
+    "d": 19.0,
+    "lens": "cb-v1",
+    "pSame": 0.6251
+   },
+   {
+    "sigma": 2.5,
+    "lot": "NutriGreen",
+    "event": 3,
+    "d": 25.0,
+    "lens": "producer-v1",
+    "pSame": 1.0
+   },
+   {
+    "sigma": 2.5,
+    "lot": "NutriGreen",
+    "event": 3,
+    "d": 25.0,
+    "lens": "eudr-v1",
+    "pSame": 0.9819
+   },
+   {
+    "sigma": 2.5,
+    "lot": "NutriGreen",
+    "event": 3,
+    "d": 25.0,
+    "lens": "cb-v1",
+    "pSame": 0.9728
+   },
+   {
+    "sigma": 5.0,
+    "lot": "BaSao",
+    "event": 1,
+    "d": 26.0,
+    "lens": "producer-v1",
+    "pSame": 1.0
+   },
+   {
+    "sigma": 5.0,
+    "lot": "BaSao",
+    "event": 1,
+    "d": 26.0,
+    "lens": "eudr-v1",
+    "pSame": 0.817
+   },
+   {
+    "sigma": 5.0,
+    "lot": "BaSao",
+    "event": 1,
+    "d": 26.0,
+    "lens": "cb-v1",
+    "pSame": 0.8676
+   },
+   {
+    "sigma": 5.0,
+    "lot": "BaSao",
+    "event": 2,
+    "d": 10.0,
+    "lens": "producer-v1",
+    "pSame": 1.0
+   },
+   {
+    "sigma": 5.0,
+    "lot": "BaSao",
+    "event": 2,
+    "d": 10.0,
+    "lens": "eudr-v1",
+    "pSame": 0.9999
+   },
+   {
+    "sigma": 5.0,
+    "lot": "BaSao",
+    "event": 2,
+    "d": 10.0,
+    "lens": "cb-v1",
+    "pSame": 0.9771
+   },
+   {
+    "sigma": 5.0,
+    "lot": "BaSao",
+    "event": 4,
+    "d": 12.0,
+    "lens": "producer-v1",
+    "pSame": 1.0
+   },
+   {
+    "sigma": 5.0,
+    "lot": "BaSao",
+    "event": 4,
+    "d": 12.0,
+    "lens": "eudr-v1",
+    "pSame": 1.0
+   },
+   {
+    "sigma": 5.0,
+    "lot": "BaSao",
+    "event": 4,
+    "d": 12.0,
+    "lens": "cb-v1",
+    "pSame": 0.9506
+   },
+   {
+    "sigma": 5.0,
+    "lot": "BaSao",
+    "event": 10,
+    "d": 26.0,
+    "lens": "producer-v1",
+    "pSame": 1.0
+   },
+   {
+    "sigma": 5.0,
+    "lot": "BaSao",
+    "event": 10,
+    "d": 26.0,
+    "lens": "eudr-v1",
+    "pSame": 0.797
+   },
+   {
+    "sigma": 5.0,
+    "lot": "BaSao",
+    "event": 10,
+    "d": 26.0,
+    "lens": "cb-v1",
+    "pSame": 0.8845
+   },
+   {
+    "sigma": 5.0,
+    "lot": "BaSao",
+    "event": 13,
+    "d": 17.0,
+    "lens": "producer-v1",
+    "pSame": 1.0
+   },
+   {
+    "sigma": 5.0,
+    "lot": "BaSao",
+    "event": 13,
+    "d": 17.0,
+    "lens": "eudr-v1",
+    "pSame": 0.9941
+   },
+   {
+    "sigma": 5.0,
+    "lot": "BaSao",
+    "event": 13,
+    "d": 17.0,
+    "lens": "cb-v1",
+    "pSame": 0.7145
+   },
+   {
+    "sigma": 5.0,
+    "lot": "BaSao",
+    "event": 14,
+    "d": 17.0,
+    "lens": "producer-v1",
+    "pSame": 1.0
+   },
+   {
+    "sigma": 5.0,
+    "lot": "BaSao",
+    "event": 14,
+    "d": 17.0,
+    "lens": "eudr-v1",
+    "pSame": 0.9951
+   },
+   {
+    "sigma": 5.0,
+    "lot": "BaSao",
+    "event": 14,
+    "d": 17.0,
+    "lens": "cb-v1",
+    "pSame": 0.7071
+   },
+   {
+    "sigma": 5.0,
+    "lot": "BaSao",
+    "event": 17,
+    "d": 26.0,
+    "lens": "producer-v1",
+    "pSame": 1.0
+   },
+   {
+    "sigma": 5.0,
+    "lot": "BaSao",
+    "event": 17,
+    "d": 26.0,
+    "lens": "eudr-v1",
+    "pSame": 0.7721
+   },
+   {
+    "sigma": 5.0,
+    "lot": "BaSao",
+    "event": 17,
+    "d": 26.0,
+    "lens": "cb-v1",
+    "pSame": 0.8952
+   },
+   {
+    "sigma": 5.0,
+    "lot": "NutriGreen",
+    "event": 1,
+    "d": 51.0,
+    "lens": "producer-v1",
+    "pSame": 0.6254
+   },
+   {
+    "sigma": 5.0,
+    "lot": "NutriGreen",
+    "event": 1,
+    "d": 51.0,
+    "lens": "eudr-v1",
+    "pSame": 1.0
+   },
+   {
+    "sigma": 5.0,
+    "lot": "NutriGreen",
+    "event": 1,
+    "d": 51.0,
+    "lens": "cb-v1",
+    "pSame": 0.6254
+   },
+   {
+    "sigma": 5.0,
+    "lot": "NutriGreen",
+    "event": 2,
+    "d": 19.0,
+    "lens": "producer-v1",
+    "pSame": 1.0
+   },
+   {
+    "sigma": 5.0,
+    "lot": "NutriGreen",
+    "event": 2,
+    "d": 19.0,
+    "lens": "eudr-v1",
+    "pSame": 0.9849
+   },
+   {
+    "sigma": 5.0,
+    "lot": "NutriGreen",
+    "event": 2,
+    "d": 19.0,
+    "lens": "cb-v1",
+    "pSame": 0.5631
+   },
+   {
+    "sigma": 5.0,
+    "lot": "NutriGreen",
+    "event": 3,
+    "d": 25.0,
+    "lens": "producer-v1",
+    "pSame": 1.0
+   },
+   {
+    "sigma": 5.0,
+    "lot": "NutriGreen",
+    "event": 3,
+    "d": 25.0,
+    "lens": "eudr-v1",
+    "pSame": 0.8459
+   },
+   {
+    "sigma": 5.0,
+    "lot": "NutriGreen",
+    "event": 3,
+    "d": 25.0,
+    "lens": "cb-v1",
+    "pSame": 0.8303
+   },
+   {
+    "sigma": 10.0,
+    "lot": "BaSao",
+    "event": 1,
+    "d": 26.0,
+    "lens": "producer-v1",
+    "pSame": 0.9921
+   },
+   {
+    "sigma": 10.0,
+    "lot": "BaSao",
+    "event": 1,
+    "d": 26.0,
+    "lens": "eudr-v1",
+    "pSame": 0.6735
+   },
+   {
+    "sigma": 10.0,
+    "lot": "BaSao",
+    "event": 1,
+    "d": 26.0,
+    "lens": "cb-v1",
+    "pSame": 0.7026
+   },
+   {
+    "sigma": 10.0,
+    "lot": "BaSao",
+    "event": 2,
+    "d": 10.0,
+    "lens": "producer-v1",
+    "pSame": 1.0
+   },
+   {
+    "sigma": 10.0,
+    "lot": "BaSao",
+    "event": 2,
+    "d": 10.0,
+    "lens": "eudr-v1",
+    "pSame": 0.9773
+   },
+   {
+    "sigma": 10.0,
+    "lot": "BaSao",
+    "event": 2,
+    "d": 10.0,
+    "lens": "cb-v1",
+    "pSame": 0.8385
+   },
+   {
+    "sigma": 10.0,
+    "lot": "BaSao",
+    "event": 4,
+    "d": 12.0,
+    "lens": "producer-v1",
+    "pSame": 1.0
+   },
+   {
+    "sigma": 10.0,
+    "lot": "BaSao",
+    "event": 4,
+    "d": 12.0,
+    "lens": "eudr-v1",
+    "pSame": 0.966
+   },
+   {
+    "sigma": 10.0,
+    "lot": "BaSao",
+    "event": 4,
+    "d": 12.0,
+    "lens": "cb-v1",
+    "pSame": 0.7919
+   },
+   {
+    "sigma": 10.0,
+    "lot": "BaSao",
+    "event": 10,
+    "d": 26.0,
+    "lens": "producer-v1",
+    "pSame": 0.9917
+   },
+   {
+    "sigma": 10.0,
+    "lot": "BaSao",
+    "event": 10,
+    "d": 26.0,
+    "lens": "eudr-v1",
+    "pSame": 0.6562
+   },
+   {
+    "sigma": 10.0,
+    "lot": "BaSao",
+    "event": 10,
+    "d": 26.0,
+    "lens": "cb-v1",
+    "pSame": 0.7168
+   },
+   {
+    "sigma": 10.0,
+    "lot": "BaSao",
+    "event": 13,
+    "d": 17.0,
+    "lens": "producer-v1",
+    "pSame": 0.999
+   },
+   {
+    "sigma": 10.0,
+    "lot": "BaSao",
+    "event": 13,
+    "d": 17.0,
+    "lens": "eudr-v1",
+    "pSame": 0.8973
+   },
+   {
+    "sigma": 10.0,
+    "lot": "BaSao",
+    "event": 13,
+    "d": 17.0,
+    "lens": "cb-v1",
+    "pSame": 0.6122
+   },
+   {
+    "sigma": 10.0,
+    "lot": "BaSao",
+    "event": 14,
+    "d": 17.0,
+    "lens": "producer-v1",
+    "pSame": 0.9998
+   },
+   {
+    "sigma": 10.0,
+    "lot": "BaSao",
+    "event": 14,
+    "d": 17.0,
+    "lens": "eudr-v1",
+    "pSame": 0.899
+   },
+   {
+    "sigma": 10.0,
+    "lot": "BaSao",
+    "event": 14,
+    "d": 17.0,
+    "lens": "cb-v1",
+    "pSame": 0.6098
+   },
+   {
+    "sigma": 10.0,
+    "lot": "BaSao",
+    "event": 17,
+    "d": 26.0,
+    "lens": "producer-v1",
+    "pSame": 0.991
+   },
+   {
+    "sigma": 10.0,
+    "lot": "BaSao",
+    "event": 17,
+    "d": 26.0,
+    "lens": "eudr-v1",
+    "pSame": 0.6405
+   },
+   {
+    "sigma": 10.0,
+    "lot": "BaSao",
+    "event": 17,
+    "d": 26.0,
+    "lens": "cb-v1",
+    "pSame": 0.7319
+   },
+   {
+    "sigma": 10.0,
+    "lot": "NutriGreen",
+    "event": 1,
+    "d": 51.0,
+    "lens": "producer-v1",
+    "pSame": 0.5826
+   },
+   {
+    "sigma": 10.0,
+    "lot": "NutriGreen",
+    "event": 1,
+    "d": 51.0,
+    "lens": "eudr-v1",
+    "pSame": 0.9841
+   },
+   {
+    "sigma": 10.0,
+    "lot": "NutriGreen",
+    "event": 1,
+    "d": 51.0,
+    "lens": "cb-v1",
+    "pSame": 0.5826
+   },
+   {
+    "sigma": 10.0,
+    "lot": "NutriGreen",
+    "event": 2,
+    "d": 19.0,
+    "lens": "producer-v1",
+    "pSame": 0.9989
+   },
+   {
+    "sigma": 10.0,
+    "lot": "NutriGreen",
+    "event": 2,
+    "d": 19.0,
+    "lens": "eudr-v1",
+    "pSame": 0.8538
+   },
+   {
+    "sigma": 10.0,
+    "lot": "NutriGreen",
+    "event": 2,
+    "d": 19.0,
+    "lens": "cb-v1",
+    "pSame": 0.516
+   },
+   {
+    "sigma": 10.0,
+    "lot": "NutriGreen",
+    "event": 3,
+    "d": 25.0,
+    "lens": "producer-v1",
+    "pSame": 0.9937
+   },
+   {
+    "sigma": 10.0,
+    "lot": "NutriGreen",
+    "event": 3,
+    "d": 25.0,
+    "lens": "eudr-v1",
+    "pSame": 0.7033
+   },
+   {
+    "sigma": 10.0,
+    "lot": "NutriGreen",
+    "event": 3,
+    "d": 25.0,
+    "lens": "cb-v1",
+    "pSame": 0.6757
+   }
+  ]
+ },
+ "F_intervals": {
+  "producer_vs_cb_5of25": [
+   0.0886,
+   0.3913
+  ],
+  "producer_vs_eudr_0of25": [
+   0,
+   0.1332
+  ],
+  "producer_vs_cb_amongOutside_5of10": [
+   0.2366,
+   0.7634
+  ],
+  "byLot": {
+   "BaSao_3of22": [
+    0.0475,
+    0.3333
+   ],
+   "NutriGreen_2of3": [
+    0.2077,
+    0.9385
+   ]
+  }
+ },
+ "G_daklak": {
+  "events": 19,
+  "anchoredAndMatched": 13,
+  "notLocatedOnChain": [
+   5,
+   8,
+   12,
+   13,
+   14,
+   15
+  ],
+  "currentPlot_reversals_all19": [
+   1,
+   2
+  ],
+  "boundPlot_agreement_anchored": 13,
+  "currentPlot_agreement_anchored": 11,
+  "rows": [
+   {
+    "event": 1,
+    "system": 8951,
+    "anchored": true,
+    "boundPlotId": 83,
+    "currentPlot_m": 0,
+    "boundPlot_m": 8951
+   },
+   {
+    "event": 2,
+    "system": 0,
+    "anchored": true,
+    "boundPlotId": 83,
+    "currentPlot_m": 8267,
+    "boundPlot_m": 0
+   },
+   {
+    "event": 3,
+    "system": 0,
+    "anchored": true,
+    "boundPlotId": 106,
+    "currentPlot_m": 0,
+    "boundPlot_m": 0
+   },
+   {
+    "event": 4,
+    "system": 0,
+    "anchored": true,
+    "boundPlotId": 106,
+    "currentPlot_m": 0,
+    "boundPlot_m": 0
+   },
+   {
+    "event": 5,
+    "system": 8273,
+    "anchored": false,
+    "boundPlotId": null,
+    "currentPlot_m": 8273,
+    "boundPlot_m": null
+   },
+   {
+    "event": 6,
+    "system": 0,
+    "anchored": true,
+    "boundPlotId": 106,
+    "currentPlot_m": 0,
+    "boundPlot_m": 0
+   },
+   {
+    "event": 7,
+    "system": 0,
+    "anchored": true,
+    "boundPlotId": 106,
+    "currentPlot_m": 0,
+    "boundPlot_m": 0
+   },
+   {
+    "event": 8,
+    "system": 0,
+    "anchored": false,
+    "boundPlotId": null,
+    "currentPlot_m": 0,
+    "boundPlot_m": null
+   },
+   {
+    "event": 9,
+    "system": 0,
+    "anchored": true,
+    "boundPlotId": 106,
+    "currentPlot_m": 0,
+    "boundPlot_m": 0
+   },
+   {
+    "event": 10,
+    "system": 0,
+    "anchored": true,
+    "boundPlotId": 106,
+    "currentPlot_m": 0,
+    "boundPlot_m": 0
+   },
+   {
+    "event": 11,
+    "system": 0,
+    "anchored": true,
+    "boundPlotId": 106,
+    "currentPlot_m": 0,
+    "boundPlot_m": 0
+   },
+   {
+    "event": 12,
+    "system": 260417,
+    "anchored": false,
+    "boundPlotId": null,
+    "currentPlot_m": 260417,
+    "boundPlot_m": null
+   },
+   {
+    "event": 13,
+    "system": 260435,
+    "anchored": false,
+    "boundPlotId": null,
+    "currentPlot_m": 260436,
+    "boundPlot_m": null
+   },
+   {
+    "event": 14,
+    "system": 0,
+    "anchored": false,
+    "boundPlotId": null,
+    "currentPlot_m": 0,
+    "boundPlot_m": null
+   },
+   {
+    "event": 15,
+    "system": 0,
+    "anchored": false,
+    "boundPlotId": null,
+    "currentPlot_m": 0,
+    "boundPlot_m": null
+   },
+   {
+    "event": 16,
+    "system": 0,
+    "anchored": true,
+    "boundPlotId": 106,
+    "currentPlot_m": 0,
+    "boundPlot_m": 0
+   },
+   {
+    "event": 17,
+    "system": 0,
+    "anchored": true,
+    "boundPlotId": 106,
+    "currentPlot_m": 0,
+    "boundPlot_m": 0
+   },
+   {
+    "event": 18,
+    "system": 0,
+    "anchored": true,
+    "boundPlotId": 106,
+    "currentPlot_m": 0,
+    "boundPlot_m": 0
+   },
+   {
+    "event": 19,
+    "system": 0,
+    "anchored": true,
+    "boundPlotId": 106,
+    "currentPlot_m": 0,
+    "boundPlot_m": 0
+   }
+  ],
+  "plotDigests": {
+   "BaSao": "0x375b99bb2288b47aa2a64a8e98093b176a3b0b70cad8a1de1ecf0185d9103e57",
+   "NutriGreen": "0xf8fb6af378ef32aff41438a725eb459f0415db332cfb18638d8b4bd095b8ef67",
+   "DakLak_current": "0xd04e28573fac6a34d9a288b5351896261dde23a1eb391e0f3ae3ccf32801b656",
+   "DakLak_previous": "0xe7114c49e1153613c2f94771fb99fab72463eee715f4aed138c251e1fcd556f9"
+  }
+ },
+ "G2_plot106_geometry_edit": {
+  "registrationDocSha256Matches": {
+   "83": true,
+   "91": true,
+   "106": true,
+   "191": true
+  },
+  "embeddedEqualsRegistered": {
+   "83": [
+    true
+   ],
+   "91": [
+    true
+   ],
+   "106": [
+    false
+   ],
+   "191": [
+    true
+   ]
+  },
+  "area_registered_ha": 676.1,
+  "area_embedded_ha": 449.0,
+  "vertexShift_m": [
+   573,
+   680,
+   846,
+   429
+  ],
+  "verdictChanges_insideOutside": [],
+  "verdictChanges_amongEventsBoundTo106": [],
+  "maxDistanceChange_outsideEvents_m": 411,
+  "rows": [
+   {
+    "event": 1,
+    "embedded106_m": 0,
+    "registered106_m": 0
+   },
+   {
+    "event": 2,
+    "embedded106_m": 8267,
+    "registered106_m": 7856
+   },
+   {
+    "event": 3,
+    "embedded106_m": 0,
+    "registered106_m": 0
+   },
+   {
+    "event": 4,
+    "embedded106_m": 0,
+    "registered106_m": 0
+   },
+   {
+    "event": 5,
+    "embedded106_m": 8273,
+    "registered106_m": 7862
+   },
+   {
+    "event": 6,
+    "embedded106_m": 0,
+    "registered106_m": 0
+   },
+   {
+    "event": 7,
+    "embedded106_m": 0,
+    "registered106_m": 0
+   },
+   {
+    "event": 8,
+    "embedded106_m": 0,
+    "registered106_m": 0
+   },
+   {
+    "event": 9,
+    "embedded106_m": 0,
+    "registered106_m": 0
+   },
+   {
+    "event": 10,
+    "embedded106_m": 0,
+    "registered106_m": 0
+   },
+   {
+    "event": 11,
+    "embedded106_m": 0,
+    "registered106_m": 0
+   },
+   {
+    "event": 12,
+    "embedded106_m": 260417,
+    "registered106_m": 260783
+   },
+   {
+    "event": 13,
+    "embedded106_m": 260436,
+    "registered106_m": 260801
+   },
+   {
+    "event": 14,
+    "embedded106_m": 0,
+    "registered106_m": 0
+   },
+   {
+    "event": 15,
+    "embedded106_m": 0,
+    "registered106_m": 0
+   },
+   {
+    "event": 16,
+    "embedded106_m": 0,
+    "registered106_m": 0
+   },
+   {
+    "event": 17,
+    "embedded106_m": 0,
+    "registered106_m": 0
+   },
+   {
+    "event": 18,
+    "embedded106_m": 0,
+    "registered106_m": 0
+   },
+   {
+    "event": 19,
+    "embedded106_m": 0,
+    "registered106_m": 0
+   }
+  ]
+ },
+ "G3_algorithm1_registration_check": {
+  "anchoredEventsChecked": 38,
+  "flagged": [
+   [
+    "DakLak",
+    3,
+    106
+   ],
+   [
+    "DakLak",
+    4,
+    106
+   ],
+   [
+    "DakLak",
+    6,
+    106
+   ],
+   [
+    "DakLak",
+    7,
+    106
+   ],
+   [
+    "DakLak",
+    9,
+    106
+   ],
+   [
+    "DakLak",
+    10,
+    106
+   ],
+   [
+    "DakLak",
+    11,
+    106
+   ],
+   [
+    "DakLak",
+    16,
+    106
+   ],
+   [
+    "DakLak",
+    17,
+    106
+   ],
+   [
+    "DakLak",
+    18,
+    106
+   ],
+   [
+    "DakLak",
+    19,
+    106
+   ]
+  ],
+  "flaggedCount": 11,
+  "registrationDocsUnverified": 0
+ },
+ "H_cost": {
+  "mainSetEventsVerifiedOnChain": 25,
+  "mainSetAnchoringTransactions": 24,
+  "productionAnchoringGasPerTx_distinct": [
+   312424,
+   312436,
+   358168,
+   358204
+  ],
+  "productionAnchoringGas_mainSet_total": 7498428,
+  "coupled_addOneLens_register": 1085110,
+  "coupled_addOneLens_regradeOnChain": 8641936,
+  "coupled_addOneLens_total": 9727046,
+  "coupled_viewOnly_addOneLens": 2220507,
+  "auditLens_addOneLens": 24518,
+  "ratio_total": 396.7,
+  "ratio_viewOnly": 90.6,
+  "publishShareOfOneAnchoringTx": 0.0785,
+  "contextBindPerEvent": {
+   "min": 25361,
+   "max": 25373,
+   "n": 19
+  },
+  "contextBindBatch25": 102310
+ },
+ "I_anchoring_lag_min_mainSet": {
+  "n": 25,
+  "min": 0.3,
+  "median": 2.9,
+  "max": 38.2
+ }
+}

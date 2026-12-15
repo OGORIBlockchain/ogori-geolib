@@ -14,9 +14,12 @@ and the field data it validates against is publicly readable on the OGORI block 
 | `contracts/GeoLib.sol` | Fixed-point spherical geometry: haversine distance, Jordan ray-casting containment, point-to-segment distance |
 | `contracts/LandRegistry.sol` | Write-once plot boundaries with per-plot distance thresholds, and in-transaction verification of a capture |
 | `contracts/LensRegistry.sol` | Append-only anchor for versioned audit rule-set digests |
+| `contracts/ContextRegistry.sol` | Log-only binding of an evidence record to its plot-version and algorithm-version digests |
 | `test/benchmark.js` | Gas benchmark across polygon sizes, plus cross-validation against production field events |
+| `test/context_benchmark.js` | Per-event on-chain grading gas, coupled and parameter-registry baselines, context-binding gas |
 | `test/latency_client.mjs` | Client-side re-assessment timing (JavaScript reimplementation of the same algorithm) |
-| `data/` | Plot polygons, 44 production field events, and the generated benchmark output |
+| `analysis/` | Public-chain audit of the three lot contracts; revision analyses (Python) |
+| `data/` | Plot polygons, 44 field events read from the public lookup pages, chain audit, generated outputs |
 
 The contracts are deliberately **not upgradeable**. A registered polygon cannot be mutated and the
 verification logic that graded a historical event cannot be replaced after the fact, which is the
@@ -28,9 +31,20 @@ whose rules cannot.
 ```bash
 npm install
 npx hardhat compile
-npx hardhat run test/benchmark.js     # gas + cross-validation, writes data/benchmark_results.json
-node test/latency_client.mjs          # client-side re-assessment timing
+npx hardhat run test/benchmark.js          # gas sweep + cross-validation, writes data/benchmark_results.json
+npx hardhat run test/context_benchmark.js  # per-event grading gas, both baselines, context binding
+node test/latency_client.mjs               # client-side timing (400 warm-up, 200 x 200 passes), writes data/latency_results.json
+python3 analysis/chain_audit.py data/events_raw.csv data/chain_audit.json   # optional: re-reads the public chain
+python3 analysis/plot_audit.py data/chain_audit.json data/plot_registrations.json   # optional: plot registrations
+python3 analysis/chain_meta.py             # optional: sending accounts, node version
+python3 analysis/revision_analyses.py      # threshold space, GNSS stability, intervals, Dak Lak context, cost model
 ```
+
+`analysis/revision_analyses.py` needs Python 3.10+ with `numpy` and `matplotlib`; it writes
+`data/phan_tich_v2.json` and the figures to `figures/`. `analysis/chain_audit.py` reads the public
+JSON-RPC endpoint of the OGORI explorer (`https://explorer.ogori.one/api/eth-rpc`) and the public
+metadata documents; it is optional because its output, `data/chain_audit.json`, is included. The same
+applies to `plot_audit.py` and `chain_meta.py`, whose outputs are also included.
 
 ### Gas, measured
 
@@ -65,6 +79,37 @@ A third lot (Dak Lak nursery, 19 events) is excluded from the headline figure. I
 reassigned mid-cycle, a supported operation for products that move between parcels, so two of its
 events were originally graded against a boundary different from the one now on file. That
 divergence is a finding in its own right and is discussed in the accompanying manuscripts.
+
+## Changes in v1.1.0
+
+- Fixed: `test/benchmark.js` resolved `data/` one directory too high and failed on a fresh clone.
+- Fixed: `test/latency_client.mjs` had a quoting error and did not run; it now implements the
+  timing design reported in the manuscript (400 warm-up passes, 200 samples of 200 passes) and
+  writes its result, with runtime and CPU, to `data/latency_results.json`.
+- Added: the NutriGreen plot polygon to `data/polygons.json` (read from the public lookup page);
+  v1.0.x carried only its area, so the NutriGreen rows could not be recomputed from the archive.
+- Added: `contracts/ContextRegistry.sol` and `test/context_benchmark.js` (context binding, per-event
+  on-chain grading gas, coupled baseline that stores thresholds with each plot record).
+- Added: `contracts/LensParamRegistry.sol`, a second baseline that keeps lens thresholds in on-chain
+  storage, registers plots once and grades through a view function (adding a lens is one write).
+- Added: `hardhat.london.config.js` and `data/hardfork_check.json`: the benchmark rerun under the
+  London rules; only deployment gas differs. The default config now names its hardfork (cancun).
+- Added: `analysis/chain_audit.py` with its output `data/chain_audit.json`, which checks every lot
+  contract on the public chain, verifies that the anchored SHA-256 equals the hash of each off-chain
+  metadata document, and maps the field events to their anchoring transactions. Events are matched
+  on coordinates and capture minute, because some Dak Lak captures taken hours apart share
+  identical coordinates (38 of 44 events match an anchored image).
+- Added: `analysis/plot_audit.py` with its output `data/plot_registrations.json`, which retrieves the
+  registration transaction of every plot referenced in the evidence documents, checks the SHA-256 of
+  each registration document and stores the registered geometry next to the embedded one.
+- Added: `analysis/chain_meta.py` with its output `data/chain_meta.json` (sending account of every
+  anchoring transaction; node version from the block extra-data).
+- Added: `analysis/revision_analyses.py`, which regenerates `data/phan_tich_v2.json` and
+  `figures/fig3_threshold_space.png`, `figures/fig4_gnss_stability.png` from the files in `data/`.
+  Its section `G3_algorithm1_registration_check` runs the plot-registration check of Algorithm 1
+  (lines 10-12 of the revised manuscript) on every anchored event.
+- Removed: an internal publishing note that was not part of the artefact.
+- Unchanged: every number in `data/benchmark_results.json` is regenerated bit-for-bit.
 
 ## Design notes
 

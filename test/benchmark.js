@@ -5,7 +5,7 @@ const path = require("path");
 const hre = require("hardhat");
 
 const E7 = 1e7;
-const DATA = path.join(__dirname, "..", "..", "data");
+const DATA = path.join(__dirname, "..", "data");
 
 const toE7 = (deg) => BigInt(Math.round(deg * E7));
 // polygons.json stores [lon, lat]; drop the repeated closing vertex

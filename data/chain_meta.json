@@ -1,0 +1,21 @@
+{
+  "anchorSenders": {
+    "BaSao": {
+      "0xf73e7bc8a4ad418e6b02e7a15afbe2eceeb8cd36": 55
+    },
+    "NutriGreen": {
+      "0x80015bf6b253b1fa09e70709f4f2e3a9fb6acfdd": 5
+    },
+    "DakLak": {
+      "0xe05339f30b802d18ae0893eec74b2f5d543a1b39": 18
+    }
+  },
+  "latestBlock": 10227241,
+  "baseFeePerGasPresent": true,
+  "node": {
+    "version": "1.13.15",
+    "client": "geth",
+    "go": "go1.21.9"
+  },
+  "note": "One sending account per lot; the transaction signature authenticates that account, not the capturing device."
+}

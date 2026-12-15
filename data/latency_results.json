@@ -1,0 +1,16 @@
+{
+  "events": 25,
+  "lenses": 3,
+  "warmUp": 400,
+  "samples": 200,
+  "passesPerSample": 200,
+  "meanMsPerPass": 0.008416598875000004,
+  "sdMs": 0.002339520794750865,
+  "p50Ms": 0.0077841,
+  "p95Ms": 0.01353143,
+  "usPerEventPerLens": 0.11222131833333339,
+  "node": "v22.23.5",
+  "cpu": "Intel(R) Xeon(R) Processor",
+  "platform": "linux x64",
+  "date": "2026-12-14T09:10:38.965Z"
+}

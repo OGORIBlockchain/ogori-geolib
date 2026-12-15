@@ -1,0 +1,30 @@
+{
+ "note": "context_benchmark.js run under the Hardhat default hardfork (cancun) and under london (hardhat.london.config.js). Only deployment gas differs (EIP-3860 initcode charge); publish, bind, bindBatch, setLens, registerPlot and verifyEvidence are identical.",
+ "deploymentGas": {
+  "LandRegistry": {
+   "cancun": 1135397,
+   "london": 1135081
+  },
+  "LensRegistry": {
+   "cancun": 100957,
+   "london": 100941
+  },
+  "ContextRegistry": {
+   "cancun": 215626,
+   "london": 215576
+  },
+  "LensParamRegistry": {
+   "cancun": 285223,
+   "london": 285153
+  }
+ },
+ "identicalUnderBoth": [
+  "LensRegistry.publish",
+  "ContextRegistry.publishPlotVersion",
+  "ContextRegistry.bind",
+  "ContextRegistry.bindBatch",
+  "LensParamRegistry.setLens",
+  "LandRegistry.registerPlot",
+  "LandRegistry.verifyEvidence"
+ ]
+}
