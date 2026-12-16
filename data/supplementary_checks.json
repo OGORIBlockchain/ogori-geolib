@@ -9994,7 +9994,7 @@
   ],
   "note": "Pages are Next.js server-rendered HTML; the step data (React Server Components payload) and the visible text are both in the HTML, so no browser rendering was needed. The plot name/area is printed on the newest step of each run of consecutive steps with the same plot. The rendered page (Playwright, Chromium) was saved for the record.",
   "screenshot": {
-   "path": "goc/lookup_daklak_2026-12-16.png",
+   "path": "figures/lookup_daklak_2026-12-16.png",
    "sha256": "4cf4fb6f879ca732cf218d574c84c1707769691df91f989818952c1cb8369df1"
   }
  }
