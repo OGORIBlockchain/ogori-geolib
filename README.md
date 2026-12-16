@@ -2,10 +2,11 @@
 
 On-chain point-in-polygon verification and versioned audit rule-sets for agri-food traceability.
 
-Research artefact accompanying two manuscripts on field-evidence verification in the OGORI
-traceability platform (Ogori Chain, PoA, `chainId 83333`). Everything here is reproducible: the
-contracts compile from source, the benchmark script regenerates every number quoted in the papers,
-and the field data it validates against is publicly readable on the OGORI block explorer.
+Research artefact on field-evidence verification in the OGORI traceability platform (Ogori Chain,
+PoA, `chainId 83333`). Everything here is reproducible: the contracts compile from source, the
+scripts regenerate every reported number from the files in `data/`, and the field data they validate
+against is publicly readable on the OGORI block explorer. From v1.1.1 the off-chain evidence documents
+are archived here as well, so the analyses can be rerun without the production servers.
 
 ## What is in here
 
@@ -18,8 +19,9 @@ and the field data it validates against is publicly readable on the OGORI block 
 | `test/benchmark.js` | Gas benchmark across polygon sizes, plus cross-validation against production field events |
 | `test/context_benchmark.js` | Per-event on-chain grading gas, coupled and parameter-registry baselines, context-binding gas |
 | `test/latency_client.mjs` | Client-side re-assessment timing (JavaScript reimplementation of the same algorithm) |
-| `analysis/` | Public-chain audit of the three lot contracts; revision analyses (Python) |
+| `analysis/` | Public-chain audit of the three lot contracts; revision analyses; evidence archiving; supplementary checks (Python) |
 | `data/` | Plot polygons, 44 field events read from the public lookup pages, chain audit, generated outputs |
+| `data/evidence/` | The 69 off-chain evidence documents anchored by the three lot contracts, byte for byte, with `index.json` |
 
 The contracts are deliberately **not upgradeable**. A registered polygon cannot be mutated and the
 verification logic that graded a historical event cannot be replaced after the fact, which is the
@@ -38,13 +40,19 @@ python3 analysis/chain_audit.py data/events_raw.csv data/chain_audit.json   # op
 python3 analysis/plot_audit.py data/chain_audit.json data/plot_registrations.json   # optional: plot registrations
 python3 analysis/chain_meta.py             # optional: sending accounts, node version
 python3 analysis/revision_analyses.py      # threshold space, GNSS stability, intervals, Dak Lak context, cost model
+python3 analysis/archive_evidence.py       # optional: re-downloads the evidence documents and checks their SHA-256
+python3 analysis/supplementary_checks.py --offline   # all captures under three lenses, intra-record spread
+sha256sum data/evidence/*/*.json           # offline: each file name is the digest anchored on chain
 ```
 
 `analysis/revision_analyses.py` needs Python 3.10+ with `numpy` and `matplotlib`; it writes
 `data/phan_tich_v2.json` and the figures to `figures/`. `analysis/chain_audit.py` reads the public
 JSON-RPC endpoint of the OGORI explorer (`https://explorer.ogori.one/api/eth-rpc`) and the public
 metadata documents; it is optional because its output, `data/chain_audit.json`, is included. The same
-applies to `plot_audit.py` and `chain_meta.py`, whose outputs are also included.
+applies to `plot_audit.py`, `chain_meta.py` and `archive_evidence.py`, whose outputs are also included.
+Without `--offline`, `supplementary_checks.py` also re-reads the transaction hashes shown on the lookup
+pages and the lookup pages themselves (sections L and M); with it, those two sections are kept from the
+included `data/supplementary_checks.json`.
 
 ### Gas, measured
 
@@ -73,12 +81,39 @@ the production platform computes off-chain in TypeScript:
 | **Combined** | **25** | **25/25** | **0.16 m** | **1 m** |
 
 Sub-metre differences come from rounding in the fixed-point representation. They are two orders of
-magnitude below consumer GPS error, so no event changes its label.
+magnitude below consumer GPS error and change no containment decision. A distance label can still
+change when a capture lies within a metre of a threshold: over all 152 captures in the evidence
+documents, using unrounded instead of whole-metre distances changes one label
+(`data/supplementary_checks.json`, section J).
 
 A third lot (Dak Lak nursery, 19 events) is excluded from the headline figure. Its plot was
-reassigned mid-cycle, a supported operation for products that move between parcels, so two of its
-events were originally graded against a boundary different from the one now on file. That
-divergence is a finding in its own right and is discussed in the accompanying manuscripts.
+reassigned mid-cycle (according to the operator, to correct an earlier assignment), so two of its
+events were originally graded against a boundary different from the one now on file. The public
+lookup page still scores those two events against the earlier plot embedded in their documents
+(`data/supplementary_checks.json`, section M). Six of its 19 events have no anchor in the lot contract;
+according to the operator they were test records.
+
+## Changes in v1.1.1
+
+- Fixed: `analysis/chain_audit.py` matched events to anchored images by the first hit, so two events
+  could map to the same evidence document. Matching is now one-to-one (an anchored image is used at
+  most once). Only Ba Sao event 22 changes: it now maps to document 538 instead of 537, which event 21
+  already uses. `analysis/revision_analyses.py` reads the event-to-anchor mapping directly from
+  `data/chain_audit.json`. In `data/phan_tich_v2.json` only the cost model changes: the main set is
+  anchored by 25 transactions (was 24) using 7,810,864 gas in total (was 7,498,428).
+- Added: `analysis/archive_evidence.py` and `data/evidence/`: every evidence document named in the
+  logs of the three lot contracts (69 documents), stored as served and checked against its anchored
+  SHA-256 (69 of 69 verified).
+- Added: `analysis/supplementary_checks.py` with its output `data/supplementary_checks.json`:
+  (J) every geotagged capture in the anchored documents of plots 191 and 91 (152 distinct images),
+  labelled under the three lenses, with Wilson intervals and a rounding sensitivity check;
+  (K) the spread of the images held by one evidence document; (L) the transaction hashes shown on the
+  lookup pages, read over JSON-RPC; (M) the lookup pages as served, with the Dak Lak steps in detail.
+- Documented: each evidence document is also recorded by a shared platform contract
+  (`0xdc2c2af84f193b74d16d498558e7c8a2b3bd0a74`, same digest and sender, one to three blocks before the
+  lot anchor). The transaction hashes on the lookup pages point to these records, not to the lot
+  anchors (section L).
+- Added: `figures/lookup_daklak_2026-12-16.png`, a capture of the Dak Lak lookup page.
 
 ## Changes in v1.1.0
 
@@ -132,6 +167,9 @@ The field events in `data/events_raw.csv` were read from the public OGORI lookup
 - NutriGreen processing lot — https://scan.ogori.vn/raw-product/600070/0x8334050Cdaecdddc926A16169e5e81533798306f
 - Dak Lak nursery lot — https://scan.ogori.vn/raw-product/600067/0x5027faAC1fe6C9a448bFC35fE3242E365488cF9d
 
+The evidence documents behind those pages are archived in `data/evidence/`; the file name of each is
+the SHA-256 anchored on chain.
+
 ## Status
 
 Research prototype. The OGORI production deployment currently performs the spatial classification
@@ -140,7 +178,7 @@ audited and are not deployed to a production network.
 
 ## Citation
 
-Manuscripts are under review. Please cite this repository until they appear.
+Please cite the archived release on Zenodo: https://doi.org/10.5281/zenodo.21807752 (all versions).
 
 ## License
 

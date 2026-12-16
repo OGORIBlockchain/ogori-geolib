@@ -258,16 +258,15 @@ out["F_intervals"] = {
 }
 
 # ------------------------------------------------------------------ G Dak Lak context
-by_event = {}
-for a in chain["anchors"]:
-    for im in a.get("images", []):
-        by_event.setdefault((a["lot"], round(im["lat"], 12), round(im["lon"], 12), (im.get("time") or "")[:16]), a)
+# event -> anchor, as assigned one-to-one by the ledger audit (coordinates + capture minute)
+anchor_by_tx = {a["tx"]: a for a in chain["anchors"]}
+ev_anchor = {(e["lot"], e["event"]): anchor_by_tx[e["anchoredTx"]] for e in chain["events"] if e["anchoredTx"]}
 G = []
 for r in rows:
     if r["lot"] != "DakLak":
         continue
     lat, lon = float(r["lat"]), float(r["lon"])
-    a = by_event.get(("DakLak", round(lat, 12), round(lon, 12), r["datetime"].replace(" ", "T")))
+    a = ev_anchor.get(("DakLak", int(r["event_no"])))
     bound = None
     if a and a.get("land"):
         bound = "DakLak_previous" if a["land"]["id"] == 83 else "DakLak_current"
@@ -328,7 +327,7 @@ out["G2_plot106_geometry_edit"] = {
 # anchored registration of the same plot id; a mismatch is flagged (PLOT_GEOMETRY_MISMATCH), not fatal.
 flags = []
 for r in rows:
-    a = by_event.get((r["lot"], round(float(r["lat"]), 12), round(float(r["lon"]), 12), r["datetime"].replace(" ", "T")))
+    a = ev_anchor.get((r["lot"], int(r["event_no"])))
     if not a or not a.get("land"):
         continue
     L = a["land"]
@@ -347,7 +346,7 @@ out["G3_algorithm1_registration_check"] = {
 prod_gas = sorted({a["gasUsed"] for a in chain["anchors"] if a.get("urlDigest")})
 main_anch = []
 for r in main:
-    a = by_event.get((r["lot"], round(float(r["lat"]), 12), round(float(r["lon"]), 12), r["datetime"].replace(" ", "T")))
+    a = ev_anchor.get((r["lot"], int(r["event_no"])))
     main_anch.append(a)
 main_txs = {a["tx"]: a["gasUsed"] for a in main_anch if a}
 lens_cost = ctx["lenses"]["cb-v1"]

@@ -71,11 +71,15 @@ for lot, addr in lots.items():
                     if a["hasLand"]:
                         a["land"] = data["land"]
 # map CSV events to anchors by coordinates
+# one-to-one: a re-anchored document can repeat an earlier document's first capture, so an
+# anchor already assigned to an earlier event of the lot is skipped (events and anchors are
+# both in chronological order)
+used = set()
 for r in rows:
     lat, lon = float(r["lat"]), float(r["lon"])
     hit = None
     for a in out["anchors"]:
-        if a["lot"] != r["lot"]:
+        if a["lot"] != r["lot"] or a["tx"] in used:
             continue
         for im in a.get("images", []):
             # coordinates AND capture minute: some captures taken hours apart share coordinates
@@ -83,6 +87,8 @@ for r in rows:
                     and (im.get("time") or "")[:16] == r["datetime"].replace(" ", "T")):
                 hit = a; break
         if hit: break
+    if hit:
+        used.add(hit["tx"])
     out["events"].append({"lot": r["lot"], "event": int(r["event_no"]), "csv_tx": r["tx_hash"][:12],
                           "anchoredTx": hit["tx"] if hit else None, "block": hit["block"] if hit else None,
                           "blockTime": hit["blockTime"] if hit else None, "captured": r["datetime"],

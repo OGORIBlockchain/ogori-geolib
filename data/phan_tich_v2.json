@@ -1498,14 +1498,14 @@
  },
  "H_cost": {
   "mainSetEventsVerifiedOnChain": 25,
-  "mainSetAnchoringTransactions": 24,
+  "mainSetAnchoringTransactions": 25,
   "productionAnchoringGasPerTx_distinct": [
    312424,
    312436,
    358168,
    358204
   ],
-  "productionAnchoringGas_mainSet_total": 7498428,
+  "productionAnchoringGas_mainSet_total": 7810864,
   "coupled_addOneLens_register": 1085110,
   "coupled_addOneLens_regradeOnChain": 8641936,
   "coupled_addOneLens_total": 9727046,
