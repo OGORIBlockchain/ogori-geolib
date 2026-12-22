@@ -91,7 +91,8 @@ reassigned (according to the operator, plot 106 was selected by mistake), so two
 originally graded against a boundary different from the one now on file. The public lookup page
 still scores those two events against the earlier plot embedded in their documents
 (`data/supplementary_checks.json`, section M). The lot was also used to try out the platform. Six of
-its 19 events have no anchor in the lot contract; according to the operator they were test records.
+its 19 events have no anchor in the lot contract; according to the operator, events 8
+and 12-15 were test records and event 5 was an actual watering that was not anchored.
 Of the 11 anchored events bound to plot 106, eight (events 4, 9-11 and 16-19) carry notes that
 contain the word "test" or arbitrary characters. These events are used only to compare plot
 geometries and distance computations, not as evidence of nursery activity.
