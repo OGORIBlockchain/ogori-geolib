@@ -87,11 +87,14 @@ documents, using unrounded instead of whole-metre distances changes one label
 (`data/supplementary_checks.json`, section J).
 
 A third lot (Dak Lak nursery, 19 events) is excluded from the headline figure. Its plot was
-reassigned mid-cycle (according to the operator, to correct an earlier assignment), so two of its
-events were originally graded against a boundary different from the one now on file. The public
-lookup page still scores those two events against the earlier plot embedded in their documents
-(`data/supplementary_checks.json`, section M). Six of its 19 events have no anchor in the lot contract;
-according to the operator they were test records.
+reassigned (according to the operator, plot 106 was selected by mistake), so two of its events were
+originally graded against a boundary different from the one now on file. The public lookup page
+still scores those two events against the earlier plot embedded in their documents
+(`data/supplementary_checks.json`, section M). The lot was also used to try out the platform. Six of
+its 19 events have no anchor in the lot contract; according to the operator they were test records.
+Of the 11 anchored events bound to plot 106, eight (events 4, 9-11 and 16-19) carry notes that
+contain the word "test" or arbitrary characters. These events are used only to compare plot
+geometries and distance computations, not as evidence of nursery activity.
 
 ## Changes in v1.1.1
 
@@ -113,7 +116,10 @@ according to the operator they were test records.
   (`0xdc2c2af84f193b74d16d498558e7c8a2b3bd0a74`, same digest and sender, one to three blocks before the
   lot anchor). The transaction hashes on the lookup pages point to these records, not to the lot
   anchors (section L).
-- Added: `figures/lookup_daklak_2026-12-16.png`, a capture of the Dak Lak lookup page.
+- Added: `figures/lookup_daklak_2026-12-16.png`, a capture of the Dak Lak lookup page (page footer
+  cropped).
+- Added: `analysis/figure1_architecture.py`, which draws the architecture figure.
+- Changed: the interface and comments of `test/latency_client.html` are now in English.
 
 ## Changes in v1.1.0
 
